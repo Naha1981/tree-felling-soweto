@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://naha1981.github.io/tree-felling-soweto/sitemap.xml
